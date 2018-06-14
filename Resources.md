@@ -2,3 +2,4 @@ PDF-ek:
 https://drive.google.com/open?id=1FFzuRM1ZcolEcC7WO8DmKU6z9WhzjsRi
 
 További linkek:
+https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-2.1
